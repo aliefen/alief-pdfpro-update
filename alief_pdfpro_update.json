@@ -1,34 +1,33 @@
 {
  "kind": "update",
  "product": "ALIEF_PDFPRO",
- "version": "1.1.0",
- "date": "2026-12-16",
- "file": "ALIEF_PDFPRO_Setup_1.1.0.exe",
- "size": 70992907,
- "sha256": "3450e368080ec58d1f9c91b234ff8564cf1eaeca2d38a125cc8f50b3644b7c13",
+ "version": "1.1.1",
+ "date": "2026-12-17",
+ "file": "ALIEF_PDFPRO_Setup_1.1.1.exe",
+ "size": 71158777,
+ "sha256": "1d4f018a61563b7cd065b16fedfc7e71b5162a2c52d14d56d353cc87ddadf165",
  "notes": [
-  "Paper margins like a real printer / PDF reDirect (Output tab > Paper margins): 5 mm on printed documents by default, shrink-to-fit or 1:1, custom per side",
-  "AutoCAD, ZWCAD, GstarCAD and BricsCAD prints are saved in the drawing's (DWG / DXF) folder",
-  "Automatic update from the Alief update server (Help > Check for updates)",
-  "Lighter program: faster start, less memory, background work at low priority on at most half of the CPU cores",
-  "Sharper charts and drawings in the PDF (kept up to 300 dpi in Balanced)"
+  "Double-click a document in the list to open it in the PDF viewer installed on the computer (pages, order and rotations as set in ALIEF PDF PRO)",
+  "Double-click the preview, or click Open in PDF viewer, to open the final merged PDF before saving",
+  "Choose the viewer on the Output tab (Windows default, viewers found on the computer, or any program); Open with... in the right-click menu",
+  "Rename a bookmark with F2 or right-click > Rename bookmark"
  ],
  "min_version": "",
- "url": "https://raw.githubusercontent.com/aliefen/alief-pdfpro-update/main/ALIEF_PDFPRO_Setup_1.1.0.exe",
+ "url": "https://raw.githubusercontent.com/aliefen/alief-pdfpro-update/main/ALIEF_PDFPRO_Setup_1.1.1.exe",
  "issuer": "PT. Alief Energy Utama",
  "parts": [
   {
-   "file": "ALIEF_PDFPRO_Setup_1.1.0.exe.part01",
+   "file": "ALIEF_PDFPRO_Setup_1.1.1.exe.part01",
    "size": 47185920,
-   "sha256": "f2388ad94bac3ed31428306d21dfa07dc0b9d9ded61e06926da295ba59e530e5",
-   "url": "https://raw.githubusercontent.com/aliefen/alief-pdfpro-update/main/ALIEF_PDFPRO_Setup_1.1.0.exe.part01"
+   "sha256": "08426cc6b7e0bb32b5d343fc8ea087d4bb9ad6fb6b84f1c29dce2d5d9adc449b",
+   "url": "https://raw.githubusercontent.com/aliefen/alief-pdfpro-update/main/ALIEF_PDFPRO_Setup_1.1.1.exe.part01"
   },
   {
-   "file": "ALIEF_PDFPRO_Setup_1.1.0.exe.part02",
-   "size": 23806987,
-   "sha256": "7a7ad9e93f78b528dec14aa1be3134ec196b19e6dfdadb6eb990c903a8b78a5f",
-   "url": "https://raw.githubusercontent.com/aliefen/alief-pdfpro-update/main/ALIEF_PDFPRO_Setup_1.1.0.exe.part02"
+   "file": "ALIEF_PDFPRO_Setup_1.1.1.exe.part02",
+   "size": 23972857,
+   "sha256": "af31d17afce8221192e791540ee8fe6ca0d5bee457ce4410a8ca289caa8f2fa2",
+   "url": "https://raw.githubusercontent.com/aliefen/alief-pdfpro-update/main/ALIEF_PDFPRO_Setup_1.1.1.exe.part02"
   }
  ],
- "signature": "gGQyBEutAPUuFpU5rR7+beHdyg4jyUP0+6TGvDqRxeNvK5HueU92gCelsxFQCUXVQ4RgwbbI6u93/CAqXgAkCQ=="
+ "signature": "HXAI4Gor7wQCcg833XNaR3IhUY1lfG1TIjOaiy9GS/1ejeDQBdtVoysnh4PN91f7+C54ohSeMwbcbDIw5cvhBQ=="
 }
