@@ -1,34 +1,35 @@
 {
  "kind": "update",
  "product": "ALIEF_PDFPRO",
- "version": "1.1.2",
- "date": "2026-12-18",
- "file": "ALIEF_PDFPRO_Setup_1.1.2.exe",
- "size": 71248102,
- "sha256": "d1a7fe6d0899d48f23f81b8e5e6a5fc4a0c8733ce501e4069c8ddd5397750a0c",
+ "version": "1.1.3",
+ "date": "2026-12-27",
+ "file": "ALIEF_PDFPRO_Setup_1.1.3.exe",
+ "size": 71286358,
+ "sha256": "6781962334fd827833f6009df88ee727a573b3f5cb60f8ca2893fae477a0a586",
  "notes": [
-  "The ALIEF PDF printer is never deleted any more - fixes \"ALIEF PDF: This plotter configuration cannot be used\" in ZWCAD / AutoCAD",
-  "Tools > Printer check: driver, port and state of the ALIEF PDF printer, repair in place, report and log",
-  "Printer checked at every start (nothing changed unless you agree to repair)",
-  "Updates are looked for every 3 hours and downloaded in the background - 'Update x.y.z ready'",
-  "Install now: one Windows permission, a small progress window, the program starts again by itself"
+  "Long documents (1000+ pages) are optimised several times faster, with the same result",
+  "Identical pictures (the logo / header a print job repeats on every page) are optimised once",
+  "Text and line compaction runs on several CPU cores and is checked page by page as before",
+  "Paper margins no longer slow down with the page count",
+  "The status shows the real stage: optimising images, compacting text, writing",
+  "A picture shown small on one page and large on another keeps the sharpness the large one needs"
  ],
  "min_version": "",
- "url": "https://raw.githubusercontent.com/aliefen/alief-pdfpro-update/main/ALIEF_PDFPRO_Setup_1.1.2.exe",
+ "url": "https://raw.githubusercontent.com/aliefen/alief-pdfpro-update/main/ALIEF_PDFPRO_Setup_1.1.3.exe",
  "issuer": "PT. Alief Energy Utama",
  "parts": [
   {
-   "file": "ALIEF_PDFPRO_Setup_1.1.2.exe.part01",
+   "file": "ALIEF_PDFPRO_Setup_1.1.3.exe.part01",
    "size": 47185920,
-   "sha256": "fbdbaf9e172877c0bbc078a717f64ec67679bffe2a07fb6bcbfe8c51c53dcaea",
-   "url": "https://raw.githubusercontent.com/aliefen/alief-pdfpro-update/main/ALIEF_PDFPRO_Setup_1.1.2.exe.part01"
+   "sha256": "ad4fc32c6f016b6764ba922a72e52478985f564e4edfbc29c7bbdb3c1e75f429",
+   "url": "https://raw.githubusercontent.com/aliefen/alief-pdfpro-update/main/ALIEF_PDFPRO_Setup_1.1.3.exe.part01"
   },
   {
-   "file": "ALIEF_PDFPRO_Setup_1.1.2.exe.part02",
-   "size": 24062182,
-   "sha256": "71e1ece1159858347d0046e308c618ede5e51d534fbb7dc24c02eafac1bafc0b",
-   "url": "https://raw.githubusercontent.com/aliefen/alief-pdfpro-update/main/ALIEF_PDFPRO_Setup_1.1.2.exe.part02"
+   "file": "ALIEF_PDFPRO_Setup_1.1.3.exe.part02",
+   "size": 24100438,
+   "sha256": "d469e401ad5d580da8b3aaafcf7fcb0ded0c73e38789e5570c83bd19de933a8a",
+   "url": "https://raw.githubusercontent.com/aliefen/alief-pdfpro-update/main/ALIEF_PDFPRO_Setup_1.1.3.exe.part02"
   }
  ],
- "signature": "IAmw3HNj3+KLaohECvKYdk+X+wtNP2KNH36Js43skpbKeJU2J36xHiyBki4JNAvq9hUvVuxGowE08uRh1slJAw=="
+ "signature": "YVrgnDAYGKn8F5+nJHc3FjveauN/SZQXVScf6/WeLuE8HdbAb9mDVUNZ6DC8wCId0kbAFkh47YJfNbUb9+31Bw=="
 }
